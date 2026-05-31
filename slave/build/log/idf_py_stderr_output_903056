@@ -1,0 +1,93 @@
+Command: ninja all
+/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/Kconfig.projbuild:1032: warning: style: quotes recommended around './Kconfig.openthread' in 'rsource ./Kconfig.openthread'
+warning: the int symbol ESP_HOSTED_BT_UART_PORT_ESP32 (defined at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/Kconfig.projbuild:915) has a non-int range [BTDM_CTRL_HCI_UART_NO (undefined), BTDM_CTRL_HCI_UART_NO (undefined)]
+warning: the int symbol ESP_HOSTED_BT_UART_BAUDRATE_ESP32 (defined at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/Kconfig.projbuild:921) has a non-int range [BTDM_CTRL_HCI_UART_BAUDRATE (undefined), BTDM_CTRL_HCI_UART_BAUDRATE (undefined)]
+Loading defaults file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/sdkconfig.defaults...
+Loading defaults file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/sdkconfig.defaults.esp32c61...
+/tmp/kconfgen_tmpxhq5hgyr:6 line was updated to CONFIG_BT_BLUEDROID_ENABLED=n
+warning: unknown kconfig symbol 'ESP_CACHE_MALLOC' assigned to 'n' in /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/sdkconfig.defaults.esp32c61
+Configuration Report                                                                                                                                    
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                                                                                                    
+   Verbosity: default                                                                                                                                   
+   Defaults policy: sdkconfig                                                                                                                           
+   Status: Finished with notifications                                                                                                                  
+                                                                                                                                                        
+  Multiple Symbol/Choice Definitions                                                                                                                    
+   ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────   
+    Multiple definitions will have higher severity in the future. Please, visit                                                                         
+    https://docs.espressif.com/projects/esp-idf-kconfig/en/latest/kconfiglib/configuration-report.html#multiple-symbol-or-choice-definition for more    
+    information.                                                                                                                                        
+    WIFI_CMD_DEFAULT_COUNTRY_NONE                                                                                                                       
+            /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/managed_components/esp-qa__wi…    
+            /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/Kconfig.projbuild:1527       
+    WIFI_CMD_DEFAULT_COUNTRY_CN                                                                                                                         
+            /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/Kconfig.projbuild:1531       
+            /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/managed_components/esp-qa__wi…    
+    WIFI_CMD_DEFAULT_COUNTRY                                                                                                                            
+            /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/Kconfig.projbuild:1521       
+            /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/managed_components/esp-qa__wi…    
+   ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────   
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+CMake Warning at /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/mahir/esp/esp-idf/components/esp_wifi/wifi_apps/roaming_app/include'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/mahir/esp/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/mahir/esp/esp-idf/components/esp_wifi/wifi_apps/roaming_app/src'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/mahir/esp/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/mahir/esp/esp-idf/components/wpa_supplicant/src' belongs to
+  component wpa_supplicant but is being used by component esp_wifi.  It is
+  recommended to define the component dependency for esp_wifi on the
+  component wpa_supplicant, i.e.  'idf_component_register(...  PRIV_REQUIRES
+  wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and specify the
+  included directory as idf_component_register(...  PRIV_INCLUDE_DIRS <dir
+  relative to component>) in the CMakeLists.txt of component wpa_supplicant.
+Call Stack (most recent call first):
+  /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/mahir/esp/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/mahir/esp/esp-idf/components/wpa_supplicant/esp_supplicant/src'
+  belongs to component wpa_supplicant but is being used by component
+  esp_wifi.  It is recommended to define the component dependency for
+  esp_wifi on the component wpa_supplicant, i.e.  'idf_component_register(...
+  PRIV_REQUIRES wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component wpa_supplicant.
+Call Stack (most recent call first):
+  /home/mahir/esp/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/mahir/esp/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+*************************************************************************************
+                    Building ESP-Hosted-MCU FW :: 2.12.8 
+*************************************************************************************

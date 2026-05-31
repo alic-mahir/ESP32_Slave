@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

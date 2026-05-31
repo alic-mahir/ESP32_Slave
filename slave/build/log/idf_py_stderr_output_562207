@@ -1,0 +1,16 @@
+Command: cmake -G Ninja -B /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave
+CMake Error at /home/mahir/esp/esp-idf/tools/cmake/build.cmake:707 (message):
+  ERROR: The "path" field in the manifest file
+  "/home/mahir/Desktop/esp/esp-idf/examples/system/console/advanced/components/cmd_system/idf_component.yml"
+  does not point to a directory.  You can safely remove this field from the
+  manifest if this project is an example copied from a component repository.
+  The dependency will be downloaded from the ESP component registry.
+  Documentation:
+  https://docs.espressif.com/projects/idf-component-manager/en/latest/reference/manifest_file.html#override-path
+
+
+Call Stack (most recent call first):
+  /home/mahir/esp/esp-idf/tools/cmake/project.cmake:773 (idf_build_process)
+  CMakeLists.txt:28 (project)
+
+

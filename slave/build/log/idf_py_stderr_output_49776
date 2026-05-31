@@ -1,0 +1,1366 @@
+Command: /home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/mahir/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB1 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c61 --revision 100 --decode-panic backtrace /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf -m '/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/mahir/esp/esp-idf/tools/idf.py'
+[0;33m--- esp-idf-monitor 1.9.0 on /dev/ttyUSB1 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m--- 0x4083ff28: [0;33mbootloader_utility_load_partition_table[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/src/bootloader_utility.c[0m[0m:[1;31m206[0m
+[0m--- 0x408404d8: [0;33mprocess_segments[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/src/esp_image_format.c[0m[0m:[1;31m588[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x4083fe5c: [0;33mbootloader_utility_load_partition_table[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/src/bootloader_utility.c[0m[0m:[1;31m178[0m
+[0m--- 0x4083ff28: [0;33mbootloader_utility_load_partition_table[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/src/bootloader_utility.c[0m[0m:[1;31m206[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpbk_aaupa"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpusus1uvp"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp5vrhgo6i"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpnxx_8g47"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpt5xfloxz"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpzgq29iy2"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp7ey6wh_0"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpf9lc1gz8"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp3og41hn_"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpsk9r7mcq"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp117s4_p5"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpy4prlunn"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpisv72yzk"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp0x9iv0c8"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmphf6e0q60"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp654wb6vb"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpcti9gdr8"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp_kpzwggi"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpbbbn8vf_"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmp5votgbgg"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpgu6ra0kj"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', '/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf', '-ex', 'add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf', '-ex', 'target remote | "/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python" -m esp_idf_panic_decoder --target esp32c61 "/tmp/tmpv4_1p2ub"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"\nRemote communication error.  Target disconnected: error while reading: Connection reset by peer.\nNo stack.\n'
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4201e402: [0;33mreq_get_dhcp_dns_status[0m[0m at [0;32m/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c[0m[0m:[1;31m289[0m
+[0m--- 0x40841ec4: [0;33m_regi2c_impl_write[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_hal_regi2c/esp32c61/regi2c_impl.c[0m[0m:[1;31m145[0m
+[0m--- 0x40800003: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x40800780: [0;33mesp_restart_noos_inner[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_system/port/soc/esp32c61/system_internal.c[0m[0m:[1;31m123[0m
+[0m--- 0x4083b970: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x4083e670: [0;33mis_xmc_chip_strict[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c[0m[0m:[1;31m925[0m
+[0m--- 0x4083b97a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/mahir/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m

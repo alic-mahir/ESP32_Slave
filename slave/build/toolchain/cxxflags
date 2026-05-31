@@ -1,0 +1,4 @@
+-march=rv32imac_zicsr_zifencei_zaamo_zalrsc
+-mtune=esp-base
+"-specs=/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/specs/picolibc.specs"
+-fno-rtti

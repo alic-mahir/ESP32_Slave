@@ -1,0 +1,2413 @@
+Command: /home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/mahir/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c61 --revision 100 --decode-panic backtrace /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf -m '/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/mahir/esp/esp-idf/tools/idf.py'
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0x1 (POWERON),boot:0xc (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (23) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (24) boot: chip revision: v1.0[0m
+[0;32mI (25) boot: efuse block revision: v0.1[0m
+[0;32mI (28) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (40) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (47) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (60) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (66) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (79) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (86) boot: End of partition table[0m
+[0;32mI (89) boot: No factory image, trying OTA 0[0m
+[0;32mI (93) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (148) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (159) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (343) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (353) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (362) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (366) boot: Set actual ota_seq=1 in otadata[0][0m
+[0;32mI (366) boot: Disabling RNG early entropy source...[0m
+[0;33mW (376) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (377) cpu_start: Unicore app[0m
+[0;33mW (387) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (392) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (392) cpu_start: Pro cpu start user code[0m
+[0;32mI (393) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (394) app_init: Application information:[0m
+[0;32mI (398) app_init: Project name:     network_adapter[0m
+[0;32mI (403) app_init: App version:      2.12.8[0m
+[0;32mI (407) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (412) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (416) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (421) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (425) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (429) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (433) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (439) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (445) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (450) spi_flash: detected chip: generic[0m
+[0;32mI (453) spi_flash: flash io: dio[0m
+[0;33mW (456) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (469) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (475) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (487) main_task: Started on CPU0[0m
+[0;32mI (499) main_task: Calling app_main()[0m
+[0;32mI (511) co-pro-main: *********************************************************************[0m
+[0;32mI (511) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (517) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (525) co-pro-main: *********************************************************************[0m
+[0;32mI (533) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (537) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (545) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (552) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (556) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (562) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (568) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (574) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (580) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (585) nw_split_router:   - Port 22[0m
+[0;32mI (589) nw_split_router:   - Port 8554[0m
+[0;32mI (592) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (599) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (604) nw_split_router:   - Port 22[0m
+[0;32mI (607) nw_split_router:   - Port 80[0m
+[0;32mI (611) nw_split_router:   - Port 443[0m
+[0;32mI (614) nw_split_router:   - Port 8080[0m
+[0;32mI (617) nw_split_router:   - Port 8554[0m
+[0;32mI (621) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (626) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (632) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (637) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (642) nw_split_router:   - Port 53[0m
+[0;32mI (646) nw_split_router:   - Port 123[0m
+[0;32mI (650) co-pro-main: DHCP at slave[0m
+[0;32mI (652) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (662) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (667) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (672) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (677) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (681) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (686) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (698) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (698) wifi:wifi certification version: v7.0[0m
+[0;32mI (699) wifi:config NVS flash: enabled[0m
+[0;32mI (702) wifi:config nano formatting: disabled[0m
+[0;32mI (707) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (714) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (718) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (722) wifi:Init management short buffer num: 32[0m
+[0;32mI (727) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (731) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (735) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (741) wifi:Init static rx buffer num: 10[0m
+[0;32mI (744) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (749) wifi_init: rx ba win: 6[0m
+[0;32mI (751) wifi_init: accept mbox: 6[0m
+[0;32mI (754) wifi_init: tcpip mbox: 32[0m
+[0;32mI (757) wifi_init: udp mbox: 6[0m
+[0;32mI (760) wifi_init: tcp mbox: 6[0m
+[0;32mI (763) wifi_init: tcp tx win: 5760[0m
+[0;32mI (766) wifi_init: tcp rx win: 5760[0m
+[0;32mI (769) wifi_init: tcp mss: 1440[0m
+[0;32mI (772) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (776) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (780) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (784) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (789) co-pro-main: SSID: myssid[0m
+[0;32mI (792) co-pro-main: Wifi provisioned[0m
+[0;32mI (795) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (799) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (864) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (865) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (866) wifi:enable tsf[0m
+[0;32mI (867) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (873) slave_wifi_std: sta started[0m
+[0;32mI (874) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (878) co-pro-main: host reset handler task started[0m
+[0;32mI (882) co-pro-main: Supported features are:[0m
+[0;32mI (886) co-pro-main: - WLAN over SPI[0m
+[0;32mI (889) h_bt: - BT/BLE[0m
+[0;32mI (891) h_bt:    - HCI Over SPI[0m
+[0;32mI (894) h_bt:    - BLE only[0m
+[0;32mI (897) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (900) co-pro-main: Supported extended features are:[0m
+[0;32mI (905) h_bt: - BT/BLE (extended)[0m
+[0;32mI (908) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (912) co-pro-main: host reconfig event[0m
+[0;32mI (916) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (920) slave_rpc: event ESPInit[0m
+[0;32mI (923) main_task: Returned from app_main()[0m
+[0;32mI (3322) co-pro-main: Slave init_config received from host[0m
+[0;32mI (3323) co-pro-main: Host capabilities: 44[0m
+[0;32mI (3323) co-pro-main: ESP<-Host wifi flow ctl start thres [80%][0m
+[0;32mI (3326) co-pro-main: ESP<-Host wifi flow ctl clear thres [60%][0m
+[0;32mI (3424) slave_rpc: Resp_MSGId for req[0x116] is [0x216], uid 1[0m
+[0;32mI (3425) slave_rpc: RPC Req [0x116] received[0m
+[0;32mI (3425) slave_rpc: RPC Req [0x116] is supported, index 18[0m
+[0;32mI (3428) slave_wifi_std:      Wifi Init Param | Default |    Host |  Actual[0m
+[0;33mW (3435) slave_wifi_std:         cache_tx_buf |       0 |      32 |       0[0m
+[0;33mW (3442) slave_wifi_std:         feature_caps |     521 |       0 |     521[0m
+[0;32mI (3448) slave_wifi_std:  End Wifi Init Param |[0m
+[0;32mI (3453) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (3458) slave_wifi_std: WiFi init config: amsdu_tx_enable changed: 0 -> 1[0m
+[0;32mI (3465) slave_wifi_std: WiFi init config: nvs_enable changed: 1 -> 0[0m
+[0;32mI (3471) slave_wifi_std: WiFi init config: sta_disconnected_pm changed: 1 -> 0[0m
+[0;33mW (3478) slave_wifi_std: WiFi init config changed, reinitializing[0m
+[0;32mI (3485) wifi:flush txq[0m
+[0;32mI (3486) wifi:stop sw txq[0m
+[0;32mI (3488) wifi:lmac stop hw txq[0m
+[0;32mI (3492) wifi:Deinit lldesc rx mblock:10[0m
+[0;32mI (3495) slave_wifi_std: sta stopped[0m
+[0;32mI (3496) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (3503) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (3507) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (3512) wifi:wifi driver task: 408388dc, prio:23, stack:6656, core=0[0m
+[0;32mI (3518) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (3521) wifi:wifi certification version: v7.0[0m
+[0;32mI (3525) wifi:config NVS flash: disabled[0m
+[0;32mI (3529) wifi:config nano formatting: disabled[0m
+[0;32mI (3533) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (3540) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (3545) wifi:Init dynamic rx mgmt buffer num: 32[0m
+[0;32mI (3549) wifi:Init management short buffer num: 32[0m
+[0;32mI (3554) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (3558) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (3562) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (3568) wifi:Init static rx buffer num: 10[0m
+[0;32mI (3572) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (3577) wifi_init: rx ba win: 6[0m
+[0;32mI (3579) wifi_init: accept mbox: 6[0m
+[0;32mI (3582) wifi_init: tcpip mbox: 32[0m
+[0;32mI (3585) wifi_init: udp mbox: 6[0m
+[0;32mI (3588) wifi_init: tcp mbox: 6[0m
+[0;32mI (3591) wifi_init: tcp tx win: 5760[0m
+[0;32mI (3594) wifi_init: tcp rx win: 5760[0m
+[0;32mI (3597) wifi_init: tcp mss: 1440[0m
+[0;32mI (3600) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (3604) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (3608) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (3612) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (3618) co-pro-main: More segment: 0 curr seq: 6 header seq: 7[0m
+
+[0;32mI (3621) slave_rpc: Sending Wi-Fi event [3][0m
+[0;32mI (3627) slave_rpc: Resp_MSGId for req[0x104] is [0x204], uid 2[0m
+[0;32mI (3632) slave_rpc: RPC Req [0x104] received[0m
+[0;32mI (3636) slave_rpc: RPC Req [0x104] is supported, index 12[0m
+[0;32mI (3643) slave_rpc: Resp_MSGId for req[0x118] is [0x218], uid 3[0m
+[0;32mI (3647) slave_rpc: RPC Req [0x118] received[0m
+[0;32mI (3651) slave_rpc: RPC Req [0x118] is supported, index 20[0m
+[0;32mI (3658) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (3664) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (3667) wifi:enable tsf[0m
+[0;32mI (3670) slave_wifi_std: send WIFI_EVENT_STA_START[0m
+[0;32mI (3676) slave_rpc: Resp_MSGId for req[0x11e] is [0x21e], uid 4[0m
+[0;32mI (3680) slave_rpc: RPC Req [0x11e] received[0m
+[0;32mI (3684) slave_rpc: RPC Req [0x11e] is supported, index 27[0m
+[0;32mI (3691) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (3695) slave_wifi_std: sta started[0m
+[0;32mI (3696) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (6095) slave_wifi_std: Wi-Fi sta scan done[0m
+[0;32mI (6868) slave_rpc: Resp_MSGId for req[0x120] is [0x220], uid 5[0m
+[0;32mI (6868) slave_rpc: RPC Req [0x120] received[0m
+[0;32mI (6868) slave_rpc: RPC Req [0x120] is supported, index 29[0m
+[0;32mI (7063) slave_rpc: Resp_MSGId for req[0x121] is [0x221], uid 6[0m
+[0;32mI (7064) slave_rpc: RPC Req [0x121] received[0m
+[0;32mI (7064) slave_rpc: RPC Req [0x121] is supported, index 31[0m
+[0;32mI (7258) slave_rpc: Resp_MSGId for req[0x11b] is [0x21b], uid 7[0m
+[0;32mI (7259) slave_rpc: RPC Req [0x11b] received[0m
+[0;32mI (7259) slave_rpc: RPC Req [0x11b] is supported, index 23[0m
+[0;32mI (7431) slave_rpc: Resp_MSGId for req[0x11c] is [0x21c], uid 8[0m
+[0;32mI (7431) slave_rpc: RPC Req [0x11c] received[0m
+[0;32mI (7431) slave_rpc: RPC Req [0x11c] is supported, index 24[0m
+[0;32mI (7435) slave_wifi_std: STA set config: SSID:MMA-WiFi[0m
+[0;33mW (7440) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;33mW (7448) slave_wifi_std: Setting new WiFi config SSID: MMA-WiFi[0m
+[0;32mI (7621) slave_rpc: Resp_MSGId for req[0x11d] is [0x21d], uid 9[0m
+[0;32mI (7621) slave_rpc: RPC Req [0x11d] received[0m
+[0;32mI (7622) slave_rpc: RPC Req [0x11d] is supported, index 26[0m
+[0;32mI (7964) slave_rpc: Resp_MSGId for req[0x11a] is [0x21a], uid 10[0m
+[0;32mI (7965) slave_rpc: RPC Req [0x11a] received[0m
+[0;32mI (7965) slave_rpc: RPC Req [0x11a] is supported, index 22[0m
+[0;33mW (7969) slave_wifi_std: Attempting to connect to SSID: MMA-WiFi[0m
+[0;32mI (7974) slave_wifi_std: Initiating WiFi connection[0m
+[0;32mI (9177) wifi:new:<10,0>, old:<1,0>, ap:<255,255>, sta:<10,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9178) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (9181) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (9185) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (9189) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9200) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (9200) wifi:(trc)phytype:CBW20-SGI, snr:62, maxRate:144, highestRateIdx:0[0m
+[0;33mW (9202) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (9211) wifi:(trc)band:2G, rate(S-MCS7, rateIdx:0), ampdu(rate:S-MCS7, schedIdx(0, stop:8)), snr:62, ampduState:wait operational[0m
+[0;32mI (9222) wifi:ifidx:0, rssi:-34, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x3, 11bgn), max_rate:144, he:0, vht:0, ht:1[0m
+[0;32mI (9233) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:5(4 us)[0m
+[0;32mI (9310) wifi:connected with MMA-WiFi, aid = 3, channel 10, BW20, bssid = b0:a7:b9:a1:08:68[0m
+[0;32mI (9311) wifi:security: WPA2-PSK, phy: bgn, rssi: -34, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (9316) wifi:pm start, type: 1, twt_start:0[0m
+
+[0;32mI (9320) wifi:pm start, type:1, aid:0x3, trans-BSSID:b0:a7:b9:a1:08:68, BSSID[5]:0x68, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (9331) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000[0m
+[0;32mI (9340) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;32mI (9350) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)[0m
+[0;32mI (9361) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;33mW (9374) slave_wifi_std: Sta mode connected[0m
+[0;32mI (9375) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (9382) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (9391) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (9400) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;33mW (9409) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1006808, TALO:0xa1b9a7b0, (ssn:3, win:64, cur_ssn:3), CONF:0xc0000001[0m
+[0;32mI (11002) esp_netif_handlers: sta ip: 192.168.1.102, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (11002) slave_network_split: Got IP[0m
+[0;32mI (11002) slave_network_split: Slave sta dhcp {IP[192.168.1.102] NM[255.255.255.0] GW[192.168.1.1]} dns{type[0] ip[192.168.1.1]}[0m
+[0;32mI (14624) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 11[0m
+[0;32mI (14624) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (14624) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (14628) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c46  T2      : 0xffffffff  
+S0/FP   : 0x408402e0  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000031  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000001  A7      : 0x0000000e  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391b8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x061a0810  T6      : 0xa1b9a7b0  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (961) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (963) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (969) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (974) co-pro-main: host reset handler task started[0m
+[0;32mI (978) co-pro-main: Supported features are:[0m
+[0;32mI (982) co-pro-main: - WLAN over SPI[0m
+[0;32mI (985) h_bt: - BT/BLE[0m
+[0;32mI (987) h_bt:    - HCI Over SPI[0m
+[0;32mI (990) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (996) co-pro-main: Supported extended features are:[0m
+[0;32mI (1001) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1004) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1012) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1016) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1706) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 13[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (803) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (880) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (962) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (964) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (969) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (975) co-pro-main: host reset handler task started[0m
+[0;32mI (978) co-pro-main: Supported features are:[0m
+[0;32mI (982) co-pro-main: - WLAN over SPI[0m
+[0;32mI (986) h_bt: - BT/BLE[0m
+[0;32mI (988) h_bt:    - HCI Over SPI[0m
+[0;32mI (991) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (997) co-pro-main: Supported extended features are:[0m
+[0;32mI (1002) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1005) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1013) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1016) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1706) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 15[0m
+[0;32mI (1707) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1707) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1711) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (962) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (963) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (969) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (975) co-pro-main: host reset handler task started[0m
+[0;32mI (978) co-pro-main: Supported features are:[0m
+[0;32mI (982) co-pro-main: - WLAN over SPI[0m
+[0;32mI (986) h_bt: - BT/BLE[0m
+[0;32mI (988) h_bt:    - HCI Over SPI[0m
+[0;32mI (990) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (997) co-pro-main: Supported extended features are:[0m
+[0;32mI (1001) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1004) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1013) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1016) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1705) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 17[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (433) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (448) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (463) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (500) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (509) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (572) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (962) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (964) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (970) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (975) co-pro-main: host reset handler task started[0m
+[0;32mI (979) co-pro-main: Supported features are:[0m
+[0;32mI (983) co-pro-main: - WLAN over SPI[0m
+[0;32mI (986) h_bt: - BT/BLE[0m
+[0;32mI (988) h_bt:    - HCI Over SPI[0m
+[0;32mI (991) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (997) co-pro-main: Supported extended features are:[0m
+[0;32mI (1002) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1005) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1013) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1017) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1706) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 19[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (962) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (963) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (963) wifi:enable tsf[0m
+[0;32mI (965) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (971) slave_wifi_std: sta started[0m
+[0;32mI (971) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (976) co-pro-main: host reset handler task started[0m
+[0;32mI (980) co-pro-main: Supported features are:[0m
+[0;32mI (984) co-pro-main: - WLAN over SPI[0m
+[0;32mI (987) h_bt: - BT/BLE[0m
+[0;32mI (989) h_bt:    - HCI Over SPI[0m
+[0;32mI (992) h_bt:    - BLE only[0m
+[0;32mI (994) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (998) co-pro-main: Supported extended features are:[0m
+[0;32mI (1003) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1006) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1010) co-pro-main: host reconfig event[0m
+[0;32mI (1014) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1018) slave_rpc: event ESPInit[0m
+[0;32mI (1021) main_task: Returned from app_main()[0m
+[0;32mI (1707) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 21[0m
+[0;32mI (1707) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1708) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1711) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (962) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (963) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (969) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (975) co-pro-main: host reset handler task started[0m
+[0;32mI (978) co-pro-main: Supported features are:[0m
+[0;32mI (982) co-pro-main: - WLAN over SPI[0m
+[0;32mI (986) h_bt: - BT/BLE[0m
+[0;32mI (988) h_bt:    - HCI Over SPI[0m
+[0;32mI (990) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (997) co-pro-main: Supported extended features are:[0m
+[0;32mI (1001) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1004) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1013) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1016) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1705) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 23[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (962) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (964) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (970) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (975) co-pro-main: host reset handler task started[0m
+[0;32mI (979) co-pro-main: Supported features are:[0m
+[0;32mI (983) co-pro-main: - WLAN over SPI[0m
+[0;32mI (986) h_bt: - BT/BLE[0m
+[0;32mI (988) h_bt:    - HCI Over SPI[0m
+[0;32mI (991) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (997) co-pro-main: Supported extended features are:[0m
+[0;32mI (1002) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1005) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1013) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1017) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1706) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 25[0m
+[0;32mI (1707) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1707) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1711) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (962) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (962) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (963) wifi:enable tsf[0m
+[0;32mI (964) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (970) slave_wifi_std: sta started[0m
+[0;32mI (971) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (975) co-pro-main: host reset handler task started[0m
+[0;32mI (979) co-pro-main: Supported features are:[0m
+[0;32mI (983) co-pro-main: - WLAN over SPI[0m
+[0;32mI (986) h_bt: - BT/BLE[0m
+[0;32mI (988) h_bt:    - HCI Over SPI[0m
+[0;32mI (991) h_bt:    - BLE only[0m
+[0;32mI (994) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (997) co-pro-main: Supported extended features are:[0m
+[0;32mI (1002) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1005) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1010) co-pro-main: host reconfig event[0m
+[0;32mI (1013) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1017) slave_rpc: event ESPInit[0m
+[0;32mI (1021) main_task: Returned from app_main()[0m
+[0;32mI (1706) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 27[0m
+[0;32mI (1707) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1707) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1711) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (960) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (961) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (961) wifi:enable tsf[0m
+[0;32mI (963) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (968) slave_wifi_std: sta started[0m
+[0;32mI (969) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (974) co-pro-main: host reset handler task started[0m
+[0;32mI (977) co-pro-main: Supported features are:[0m
+[0;32mI (981) co-pro-main: - WLAN over SPI[0m
+[0;32mI (985) h_bt: - BT/BLE[0m
+[0;32mI (987) h_bt:    - HCI Over SPI[0m
+[0;32mI (990) h_bt:    - BLE only[0m
+[0;32mI (992) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (996) co-pro-main: Supported extended features are:[0m
+[0;32mI (1001) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1004) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1008) co-pro-main: host reconfig event[0m
+[0;32mI (1012) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1015) slave_rpc: event ESPInit[0m
+[0;32mI (1019) main_task: Returned from app_main()[0m
+[0;32mI (1705) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 29[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (961) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (963) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (969) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (974) co-pro-main: host reset handler task started[0m
+[0;32mI (978) co-pro-main: Supported features are:[0m
+[0;32mI (982) co-pro-main: - WLAN over SPI[0m
+[0;32mI (985) h_bt: - BT/BLE[0m
+[0;32mI (987) h_bt:    - HCI Over SPI[0m
+[0;32mI (990) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (996) co-pro-main: Supported extended features are:[0m
+[0;32mI (1001) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1004) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1012) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1016) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1705) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 31[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (961) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (963) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (969) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (974) co-pro-main: host reset handler task started[0m
+[0;32mI (978) co-pro-main: Supported features are:[0m
+[0;32mI (982) co-pro-main: - WLAN over SPI[0m
+[0;32mI (985) h_bt: - BT/BLE[0m
+[0;32mI (987) h_bt:    - HCI Over SPI[0m
+[0;32mI (990) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (996) co-pro-main: Supported extended features are:[0m
+[0;32mI (1001) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1004) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1012) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1016) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1705) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 33[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400378a0  RA      : 0x4201e3cc  SP      : 0x40837b60  GP      : 0x40819f04  
+TP      : 0x40837de0  T0      : 0x400367be  T1      : 0x40837c40  T2      : 0xffffffff  
+S0/FP   : 0x40841ec4  S1      : 0x40837c38  A0      : 0x00000001  A1      : 0x40837c38  
+A2      : 0x40837c3c  A3      : 0x00000030  A4      : 0x40837c39  A5      : 0x40837c39  
+A6      : 0x00000000  A7      : 0x00000008  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x0000000a  S5      : 0x408391a8  S6      : 0x00000000  S7      : 0x0000000a  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x40837b50  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf"
+0x400378a0 in ?? ()
+#0  0x400378a0 in ?? ()
+#1  0x4201e3cc in req_get_dhcp_dns_status (req=<optimized out>, resp=<optimized out>, priv_data=<optimized out>) at /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/main/slave_network_split.c:286
+#2  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: 3748cdf76
+
+Rebooting...
+ESP-ROM:esp32c61-eco3-20250228
+Build:Feb 28 2025
+rst:0xc (SW_CPU),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800780
+SPI mode:DIO, clock div:1
+load:0x40845790,len:0x1624
+load:0x4083b970,len:0xde8
+load:0x4083e670,len:0x3914
+entry 0x4083b97a
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4996-gc1b7f38212 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time May 30 2026 16:49:10[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (30) boot: efuse block revision: v0.1[0m
+[0;32mI (33) boot.esp32c61: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c61: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32c61: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 ota_0            OTA app          00 10 00010000 00180000[0m
+[0;32mI (84) boot:  4 ota_1            OTA app          00 11 00190000 00180000[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (94) esp_image: segment 0: paddr=00010020 vaddr=42110020 size=42d08h (273672) map[0m
+[0;32mI (166) esp_image: segment 1: paddr=00052d30 vaddr=40800000 size=0d2e8h ( 53992) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00060020 vaddr=42000020 size=1027ach (1058732) map[0m
+[0;32mI (432) esp_image: segment 3: paddr=001627d4 vaddr=4080d2e8 size=0c410h ( 50192) load[0m
+[0;32mI (447) esp_image: segment 4: paddr=0016ebec vaddr=40819700 size=040ach ( 16556) load[0m
+[0;32mI (462) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (463) boot: Disabling RNG early entropy source...[0m
+[0;33mW (473) pmu_init: blk_version is less than 2, pvt function not supported in efuse.[0m
+[0;32mI (474) cpu_start: Unicore app[0m
+[0;33mW (483) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (489) cpu_start: GPIO 10 and 11 are used as console UART I/O pins[0m
+[0;32mI (489) cpu_start: Pro cpu start user code[0m
+[0;32mI (489) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (491) app_init: Application information:[0m
+[0;32mI (495) app_init: Project name:     network_adapter[0m
+[0;32mI (499) app_init: App version:      2.12.8[0m
+[0;32mI (503) app_init: Compile time:     May 30 2026 17:40:42[0m
+[0;32mI (508) app_init: ELF file SHA256:  3748cdf76...[0m
+[0;32mI (513) app_init: ESP-IDF:          v6.1-dev-4996-gc1b7f38212[0m
+[0;32mI (518) efuse_init: Min chip rev:     v1.0[0m
+[0;32mI (522) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (526) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 40825D80 len 000268F0 (154 KiB): RAM[0m
+[0;32mI (541) heap_init: At 4084C670 len 00002F58 (11 KiB): RAM[0m
+[0;32mI (547) spi_flash: detected chip: generic[0m
+[0;32mI (550) spi_flash: flash io: dio[0m
+[0;33mW (553) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (566) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (571) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+coex firmware version: 35a7c2e
+coexist rom version 8eb30e1cd
+[0;32mI (584) main_task: Started on CPU0[0m
+[0;32mI (596) main_task: Calling app_main()[0m
+[0;32mI (608) co-pro-main: *********************************************************************[0m
+[0;32mI (608) co-pro-main:                 ESP-Hosted-MCU Slave FW version :: 2.12.8                        [0m
+[0;32mI (614) co-pro-main:                 Transport used :: SPI only                      [0m
+[0;32mI (622) co-pro-main: *********************************************************************[0m
+[0;32mI (630) SPI_DRIVER: Using SPI interface[0m
+[0;32mI (634) SPI_DRIVER: SPI Ctrl:1 mode: 3, Freq:ConfigAtHost[0m
+GPIOs: CLK:6 MOSI:7 MISO:2 CS:8 HS:22 DR:23
+
+[0;32mI (642) SPI_DRIVER: Hosted SPI queue size: Tx:10 Rx:10[0m
+[0;32mI (649) SPI_DRIVER: SPI post process task started[0m
+[0;32mI (653) co-pro-main: Configuring host static port forwarding rules from slave kconfig[0m
+[0;32mI (659) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (665) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (671) nw_split_router: Host reserved TCP src ports: 22,8554[0m
+[0;32mI (677) nw_split_router: Initialized 2 allowed tcp_src ports:[0m
+[0;32mI (682) nw_split_router:   - Port 22[0m
+[0;32mI (686) nw_split_router:   - Port 8554[0m
+[0;32mI (689) nw_split_router: Host reserved TCP dst ports: 22,80,443,8080,8554[0m
+[0;32mI (696) nw_split_router: Initialized 5 allowed tcp_dst ports:[0m
+[0;32mI (701) nw_split_router:   - Port 22[0m
+[0;32mI (704) nw_split_router:   - Port 80[0m
+[0;32mI (708) nw_split_router:   - Port 443[0m
+[0;32mI (711) nw_split_router:   - Port 8080[0m
+[0;32mI (714) nw_split_router:   - Port 8554[0m
+[0;32mI (718) nw_split_router: Host reserved UDP src ports: none[0m
+[0;32mI (723) nw_split_router: Host reserved UDP dst ports: 53,123[0m
+[0;32mI (729) nw_split_router: host reserved udp dst ports: 53,123[0m
+[0;32mI (734) nw_split_router: Initialized 2 allowed udp_dst ports:[0m
+[0;32mI (739) nw_split_router:   - Port 53[0m
+[0;32mI (743) nw_split_router:   - Port 123[0m
+[0;32mI (747) co-pro-main: DHCP at slave[0m
+[0;32mI (749) co-pro-main: Default LWIP post filtering packets to send: slave. Host need to use **static netif** only[0m
+[0;32mI (759) slave_wifi_std: === __wrap_esp_wifi_init called ===[0m
+[0;32mI (764) slave_wifi_std: First-time WiFi initialization[0m
+[0;32mI (769) slave_wifi_std: Calling __real_esp_wifi_init...[0m
+[0;32mI (774) pp: pp rom version: 1fd67e4c6[0m
+[0;32mI (778) net80211: net80211 rom version: 1fd67e4c6[0m
+[0;32mI (783) wifi:wifi driver task: 4083abcc, prio:23, stack:6656, core=0[0m
+[0;32mI (795) wifi:wifi firmware version: 35d8479[0m
+[0;32mI (795) wifi:wifi certification version: v7.0[0m
+[0;32mI (796) wifi:config NVS flash: enabled[0m
+[0;32mI (799) wifi:config nano formatting: disabled[0m
+[0;32mI (804) wifi:mac_version:HAL_MAC_ESP32AX_762_ECO3,ut_version:N, band mode:0x1[0m
+[0;32mI (811) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (815) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (819) wifi:Init management short buffer num: 32[0m
+[0;32mI (824) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (828) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (832) wifi:Init static rx buffer size: 1700 (rxctrl:64, csi:512)[0m
+[0;32mI (838) wifi:Init static rx buffer num: 10[0m
+[0;32mI (841) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (846) wifi_init: rx ba win: 6[0m
+[0;32mI (848) wifi_init: accept mbox: 6[0m
+[0;32mI (851) wifi_init: tcpip mbox: 32[0m
+[0;32mI (854) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (860) wifi_init: tcp tx win: 5760[0m
+[0;32mI (863) wifi_init: tcp rx win: 5760[0m
+[0;32mI (866) wifi_init: tcp mss: 1440[0m
+[0;32mI (869) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (873) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (877) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (881) slave_wifi_std: __real_esp_wifi_init returned: 0[0m
+[0;32mI (886) co-pro-main: SSID: myssid[0m
+[0;32mI (889) co-pro-main: Wifi provisioned[0m
+[0;32mI (892) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (896) phy_init: phy_version 282,a2b3f88,Apr 22 2026,17:01:12[0m
+[0;32mI (961) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (962) wifi:mode : sta (30:ed:a0:eb:e4:4c)[0m
+[0;32mI (962) wifi:enable tsf[0m
+[0;32mI (963) slave_rpc: Sending Wi-Fi event [43][0m
+[0;32mI (969) slave_wifi_std: sta started[0m
+[0;32mI (970) slave_rpc: Sending Wi-Fi event [2][0m
+[0;32mI (975) co-pro-main: host reset handler task started[0m
+[0;32mI (978) co-pro-main: Supported features are:[0m
+[0;32mI (982) co-pro-main: - WLAN over SPI[0m
+[0;32mI (986) h_bt: - BT/BLE[0m
+[0;32mI (988) h_bt:    - HCI Over SPI[0m
+[0;32mI (990) h_bt:    - BLE only[0m
+[0;32mI (993) co-pro-main: capabilities: 0xe8[0m
+[0;32mI (997) co-pro-main: Supported extended features are:[0m
+[0;32mI (1001) h_bt: - BT/BLE (extended)[0m
+[0;32mI (1004) co-pro-main: extended capabilities: 0x0[0m
+[0;32mI (1009) co-pro-main: host reconfig event[0m
+[0;32mI (1013) SPI_DRIVER: Slave chip Id[12][0m
+[0;32mI (1016) slave_rpc: event ESPInit[0m
+[0;32mI (1020) main_task: Returned from app_main()[0m
+[0;32mI (1705) slave_rpc: Resp_MSGId for req[0x161] is [0x261], uid 35[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] received[0m
+[0;32mI (1706) slave_rpc: RPC Req [0x161] is supported, index 64[0m
+[0;32mI (1710) slave_network_split: static_ip_ret: 0 dns_ret: 0[0m

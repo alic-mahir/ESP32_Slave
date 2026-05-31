@@ -1,0 +1,11 @@
+echo Warning: ROM ELF is not supported yet for "esp32c61".\n
+
+
+
+# Load bootloader symbols
+set confirm off
+    add-symbol-file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/bootloader/bootloader.elf
+set confirm on
+
+# Load application symbols
+file /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build/network_adapter.elf

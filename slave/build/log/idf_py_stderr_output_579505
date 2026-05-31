@@ -1,0 +1,19 @@
+Command: cmake -G Ninja -B /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/mahir/.espressif/python_env/idf6.1_py3.10_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/mahir/Desktop/microbitdesig-transition/ESP_as_slave_coprocessor/esp-hosted-mcu/esp-hosted-mcu/slave
+CMake Error at /home/mahir/esp/esp-idf/tools/cmake/build.cmake:707 (message):
+  WARNING: Component "espressif/cmd_system" not found
+
+  WARNING: Component "espressif/cmd_system" not found
+
+  ERROR: Version solving failed:
+
+      - no versions of espressif/cmd_system match *
+      - project depends on espressif/cmd_system (*)
+
+  Result: Because project depends on espressif/cmd_system (*) which doesn't
+  match any versions, version solving failed.
+
+Call Stack (most recent call first):
+  /home/mahir/esp/esp-idf/tools/cmake/project.cmake:773 (idf_build_process)
+  CMakeLists.txt:28 (project)
+
+
